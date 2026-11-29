@@ -1,8 +1,8 @@
 {
-  "versao": "1.9.7",
-  "arquivo": "VersoPro-Instalador-1.9.7.exe",
-  "sha256": "7b722be995f32994d43e4ef2feb6e15f5eb2601758f9d4178454302a788796ef",
-  "tamanho": 135908487,
-  "notas": "Nova Contagem regressiva em Apresentar: coloque o horário do culto e o projetor, a Smart TV e o OBS mostram quanto falta para começar, com 8 estilos de relógio e 9 fundos animados (ou sua foto). Ao chegar a zero aparece uma mensagem de boas-vindas.",
-  "data": "2026-11-29T20:48:59.000Z"
+  "versao": "1.9.8",
+  "arquivo": "VersoPro-Instalador-1.9.8.exe",
+  "sha256": "73c548e038202b447c7bb6900e48d6ef12eac535b3755b7d7f87a69624a878bb",
+  "tamanho": 135938920,
+  "notas": "Modo leve para PC simples: a projeção não trava mais ao abrir nem ao passar de página. Em computador fraco ele liga sozinho (dá para mudar em Configurações › Projetor · Modo leve): os efeitos animados ficam parados num quadro bonito, sem desfoque de vidro, e a troca de página é rápida. Também ficou mais leve para todos: o projetor não lê de novo todo o estilo dos geradores a cada página e o ajuste do tamanho da letra não mede de novo o que não mudou.",
+  "data": "2026-11-29T21:30:33.882Z"
 }
