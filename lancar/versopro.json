@@ -1,8 +1,8 @@
 {
-  "versao": "1.9.8",
-  "arquivo": "VersoPro-Instalador-1.9.8.exe",
-  "sha256": "73c548e038202b447c7bb6900e48d6ef12eac535b3755b7d7f87a69624a878bb",
-  "tamanho": 135938920,
-  "notas": "Modo leve para PC simples: a projeção não trava mais ao abrir nem ao passar de página. Em computador fraco ele liga sozinho (dá para mudar em Configurações › Projetor · Modo leve): os efeitos animados ficam parados num quadro bonito, sem desfoque de vidro, e a troca de página é rápida. Também ficou mais leve para todos: o projetor não lê de novo todo o estilo dos geradores a cada página e o ajuste do tamanho da letra não mede de novo o que não mudou.",
-  "data": "2026-11-29T21:30:33.882Z"
+  "versao": "1.9.9",
+  "arquivo": "VersoPro-Instalador-1.9.9.exe",
+  "sha256": "72c51240b54561af1cec02be76215ec253acbff9aa796521b897ef6a9b42aedc",
+  "tamanho": 136034470,
+  "notas": "Corrigido: às vezes a letra ficava saindo e entrando várias vezes no projetor (principalmente no Gerador 3.0). A prévia do programa reajustava o tamanho da fonte e o slide era enviado de novo para o projetor; agora cada tela ajusta a fonte sozinha e a página só é enviada quando muda de verdade.",
+  "data": "2026-11-29T22:28:06.872Z"
 }
