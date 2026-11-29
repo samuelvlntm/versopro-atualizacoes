@@ -1,8 +1,8 @@
 {
-  "versao": "1.9.4",
-  "arquivo": "VersoPro-Instalador-1.9.4.exe",
-  "sha256": "057be1964d70c2d4f1905f6d3c258663febc084f877ebcee96d349978add21ee",
-  "tamanho": 135939586,
-  "notas": "Câmera do celular (VersoCam) mais lisa no Vídeo letra e em Apresentar: o PC guarda um pouquinho de vídeo para o Wi-Fi não dar trancos, desenha cada quadro na hora certa e não pula mais quadros no meio (era isso que deixava a imagem cheia de borrões e quadrados). No Vídeo letra, trocar de página não deixa mais a tela preta: o vídeo de fundo continua e só a letra troca.",
-  "data": "2026-11-27T20:34:30.000Z"
+  "versao": "1.9.6",
+  "arquivo": "VersoPro-Instalador-1.9.6.exe",
+  "sha256": "ae9a8c3dcc40266fb3c0e549dbb5c7ea63c2a049534e1199d3423906fec70d60",
+  "tamanho": 135922976,
+  "notas": "Smart TV: TVs com navegador mais antigo ficavam só na logo do VersoPro e a letra não aparecia. Agora a TV troca sozinha para um modo compatível e o programa reconhece a TV como conectada. Inclui também a busca de músicas mais rápida da 1.9.5.",
+  "data": "2026-11-29T19:36:49.000Z"
 }
