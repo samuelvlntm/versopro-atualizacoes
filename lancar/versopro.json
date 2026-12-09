@@ -1,8 +1,8 @@
 {
-  "versao": "1.9.9",
-  "arquivo": "VersoPro-Instalador-1.9.9.exe",
-  "sha256": "72c51240b54561af1cec02be76215ec253acbff9aa796521b897ef6a9b42aedc",
-  "tamanho": 136034470,
-  "notas": "Corrigido: às vezes a letra ficava saindo e entrando várias vezes no projetor (principalmente no Gerador 3.0). A prévia do programa reajustava o tamanho da fonte e o slide era enviado de novo para o projetor; agora cada tela ajusta a fonte sozinha e a página só é enviada quando muda de verdade.",
-  "data": "2026-11-29T22:28:06.872Z"
+  "versao": "1.10.0",
+  "arquivo": "VersoPro-Instalador-1.10.0.exe",
+  "sha256": "918247166bf0856175a0d73e82661e1c79e8d1714697702f2aa0d73fcaa38535",
+  "tamanho": 135900020,
+  "notas": "Câmeras do celular (VersoCam): corrigido o vídeo que travava e \"pulava\" de tempos em tempos quando havia várias câmeras ligadas. Agora a câmera que ninguém está vendo para de mandar vídeo e deixa o Wi-Fi livre, e as miniaturas em Apresentar › Câmera ficaram bem mais leves. Novo: botão Desligar/Ligar em cada câmera do celular em Apresentar › Câmera. Novo: olhinho na prévia de Letras mostra só a letra em fonte comum, sem efeitos; o telão continua normal.",
+  "data": "2026-12-09T19:17:52.288Z"
 }
