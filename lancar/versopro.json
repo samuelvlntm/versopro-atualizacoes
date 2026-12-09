@@ -1,8 +1,8 @@
 {
-  "versao": "1.10.0",
-  "arquivo": "VersoPro-Instalador-1.10.0.exe",
-  "sha256": "918247166bf0856175a0d73e82661e1c79e8d1714697702f2aa0d73fcaa38535",
-  "tamanho": 135900020,
-  "notas": "Câmeras do celular (VersoCam): corrigido o vídeo que travava e \"pulava\" de tempos em tempos quando havia várias câmeras ligadas. Agora a câmera que ninguém está vendo para de mandar vídeo e deixa o Wi-Fi livre, e as miniaturas em Apresentar › Câmera ficaram bem mais leves. Novo: botão Desligar/Ligar em cada câmera do celular em Apresentar › Câmera. Novo: olhinho na prévia de Letras mostra só a letra em fonte comum, sem efeitos; o telão continua normal.",
-  "data": "2026-12-09T19:17:52.288Z"
+  "versao": "1.10.1",
+  "arquivo": "VersoPro-Instalador-1.10.1.exe",
+  "sha256": "4f8e54515596c8917d6503a091892202c7e56f86e3d73f183d98d94ac1a33f16",
+  "tamanho": 135900058,
+  "notas": "Fonte, efeito e textura e Aplicar estilo agora mostram uma prévia grande da página: passe o mouse numa fonte, efeito, textura ou modelo e veja como fica antes de escolher. Nada muda no telão até você clicar em Aplicar.",
+  "data": "2026-12-09T19:46:19.556Z"
 }
