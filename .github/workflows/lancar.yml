@@ -1,8 +1,6 @@
 name: Publicar versão
 on:
   workflow_dispatch:
-  push:
-    branches: [claude/project-thread-0uk638]
 permissions:
   contents: write
 jobs:
