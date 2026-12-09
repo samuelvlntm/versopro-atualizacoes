@@ -1,8 +1,8 @@
 {
-  "versao": "1.10.1",
-  "arquivo": "VersoPro-Instalador-1.10.1.exe",
-  "sha256": "4f8e54515596c8917d6503a091892202c7e56f86e3d73f183d98d94ac1a33f16",
-  "tamanho": 135900058,
-  "notas": "Fonte, efeito e textura e Aplicar estilo agora mostram uma prévia grande da página: passe o mouse numa fonte, efeito, textura ou modelo e veja como fica antes de escolher. Nada muda no telão até você clicar em Aplicar.",
-  "data": "2026-12-09T19:46:19.556Z"
+  "versao": "1.10.3",
+  "arquivo": "VersoPro-Instalador-1.10.3.exe",
+  "sha256": "58cf3ef3b37eeb8325fd068497e65f26e3b7c1019654880b75901e7fb3346ff5",
+  "tamanho": 135973798,
+  "notas": "Novo: Mais opções › Escolher visual mostra miniaturas de cada gerador, outras versões do show, paletas e tipografias na página atual, com prévia grande ao passar o mouse; nada muda no telão até Aplicar. Vídeo letra pode usar o estilo da música (vídeo ou câmera no fundo, letra do gerador por cima). O telão agora segue a última tela posta Na tela mesmo trocando de página (a câmera continua ao abrir Letras), e só uma tela projeta por vez. Novo: Cenas rápidas 1 a 9 na barra do projetor (Ctrl+1 a 9 troca, Ctrl+Shift+número guarda a tela aberta).",
+  "data": "2026-12-09T20:46:25.461Z"
 }
