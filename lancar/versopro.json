@@ -1,8 +1,8 @@
 {
-  "versao": "1.10.4",
-  "arquivo": "VersoPro-Instalador-1.10.4.exe",
-  "sha256": "3e92dc203bc85c0d5c1b446b9dc308fa9067a4b186ac2a9208d0663b80e29fbd",
-  "tamanho": 135951883,
-  "notas": "Novo: em Adicionar letra, o botão \"Pesquisar letra na internet\" procura a música no Letras.mus.br, mostra os resultados e a letra, e \"Usar esta letra\" já preenche título, artista e letra. Na Bíblia, as setas e Anterior/Próximo mantêm o versículo atual centralizado na lista.",
-  "data": "2026-12-10T15:46:47.151Z"
+  "versao": "1.10.5",
+  "arquivo": "VersoPro-Instalador-1.10.5.exe",
+  "sha256": "57ad12211820e2e8ff8d3bb9baeb9c794fa4285f45d1b7691175138b1dd95d28",
+  "tamanho": 135982662,
+  "notas": "Novo no YouTube (Apresentar): a prévia toca só aqui no PC, então dá para achar o minuto antes de aparecer no telão; ao apertar Projetar, o telão já começa nesse minuto. Busca do minuto melhor: barra maior que mostra o tempo ao passar o mouse, botões de 10s e 1s, setas do teclado, campo \"Ir para\" (ex.: 1:40), \"Marcar início\" por vídeo e opção \"Projetar pausado\". Inclui o que veio na 1.10.4.",
+  "data": "2026-12-10T15:58:20.643Z"
 }
